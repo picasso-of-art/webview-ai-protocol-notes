@@ -3,7 +3,7 @@
 > 一份**方法论**，不是一个代理工具。
 > 文中所有域名、品牌、字段值均为虚构；示例代码连的是本地假上游，不需要任何真实目标就能跑通。
 
-[![selftest](https://github.com/stzb-helper/webview-ai-protocol-notes/actions/workflows/selftest.yml/badge.svg)](https://github.com/stzb-helper/webview-ai-protocol-notes/actions/workflows/selftest.yml)
+[![selftest](https://github.com/picasso-1881/webview-ai-protocol-notes/actions/workflows/selftest.yml/badge.svg)](https://github.com/picasso-1881/webview-ai-protocol-notes/actions/workflows/selftest.yml)
 
 ---
 
